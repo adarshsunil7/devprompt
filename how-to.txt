@@ -1,0 +1,10 @@
+Created DevPrompt, a Python desktop app for developers. Features:
+- 9 Prompt Types: Code Generation, Code Review, Debugging, Refactoring, Documentation, Architecture, Testing, Optimization, Security
+- 15+ Languages & 15+ Frameworks supported
+- Configurable Experience & Detail Levels
+- Optional Context: Code snippets, constraints, examples, error logs, project context, output format
+- Export: Copy to clipboard or save to file
+To run:
+cd /Users/adarshsunil/Documents/projects/opencode/project-alpha
+source venv313/bin/activate
+python3 app.py
